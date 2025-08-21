@@ -1,0 +1,17 @@
+Part12 Intro - Default Methods
+*Default methods enable you to add new functionality to existing interface
+*Default methods are also known as defender methods or virtual extension methods
+
+Example 1
+
+                                      WebDriver(I)
+ChromeDriver         GeckoDriver        EdgeDriver      SafariDriver
+
+to add new functionaility minimize
+
+Example 2
+
+                                     Car(I)
+Audi            Benz                 RR          Jaguar
+
+Tesla is a hydrid car where it cannot use the methods in car interface that is engine 
